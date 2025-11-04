@@ -1,0 +1,213 @@
+
+body {
+    font-family: 'Courier New', 'Monaco', 'Consolas', monospace;
+    background-color: #000;
+    color: #00ff41;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    text-shadow: 0 0 5px #00ff41;
+}
+
+/* Post form container */
+.form-container {
+    background-color: #0a0a0a;
+    padding: 32px 36px 28px 36px;
+    border: 2px solid #00ff41;
+    border-radius: 0;
+    box-shadow: 0 0 22px rgba(0,255,65,0.3), inset 0 0 16px rgba(0,255,65,0.08);
+    color: #00ff41;
+    width: 100%;
+    max-width: 500px;
+    margin: 64px auto 32px auto;
+}
+
+/* Post form labels and fields */
+.form-container label {
+    display: block;
+    font-size: 16px;
+    margin-top: 24px;
+    margin-bottom: 6px;
+    font-family: 'Courier New', monospace;
+    color: #00ff41;
+    text-shadow: 0 0 3px #00ff4166;
+}
+
+.form-container input[type="text"],
+.form-container textarea {
+    width: 100%;
+    background: #141d14;
+    border: 1.5px solid #00ff41;
+    color: #00ff41;
+    font-size: 15px;
+    font-family: 'Courier New', monospace;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    outline: none;
+    border-radius: 0;
+    transition: background 0.2s, border 0.2s;
+}
+
+.form-container input[type="text"]:focus,
+.form-container textarea:focus {
+    background: #101100;
+    border-color: #83ffb9;
+}
+
+.form-container textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* Buttons */
+.form-container button,
+.form-container .cancel-btn,
+.form-container input[type="submit"] {
+    background: #00ff41;
+    color: #000;
+    border: none;
+    border-radius: 0;
+    font-family: 'Courier New', monospace;
+    padding: 9px 24px;
+    margin-top: 10px;
+    margin-right: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    letter-spacing: 1px;
+    box-shadow: 0 0 10px #00ff41cc;
+    transition: background 0.22s, color 0.22s, box-shadow 0.22s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.form-container button:hover,
+.form-container input[type="submit"]:hover,
+.form-container .cancel-btn:hover {
+    background: #262;
+    color: #00ff41;
+    box-shadow: 0 0 16px #00ff41;
+}
+
+.form-container .cancel-btn {
+    background: #111;
+    color: #00ff41;
+    border: 1px solid #00ff41;
+    margin-left: 6px;
+}
+
+/* Toast message styles */
+.toast {
+    margin-bottom: 22px;
+    margin-top: 10px;
+    padding: 10px 18px;
+    border-radius: 0;
+    font-family: 'Courier New', monospace;
+    font-size: 15px;
+    border-left: 5px solid #00ff41;
+    background: #1b261b;
+    color: #00ff41;
+    box-shadow: 0 0 10px #00ff4188;
+}
+
+.toast.bg-success { 
+    background: #002e09;
+    color: #00ff41;
+    border-left: 5px solid #14ff80;
+}
+.toast.bg-warning { 
+    background: #353900;
+    color: #e1ff00;
+    border-left: 5px solid #ffe600;
+}
+.toast.bg-danger { 
+    background: #340000;
+    color: #ff4040;
+    border-left: 5px solid #ff4e50;
+}
+
+/* List of posts */
+.form-container ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0 0 20px 0;
+}
+
+.form-container ul li {
+    background: #101a13;
+    color: #00ff41;
+    margin-bottom: 16px;
+    padding: 16px 18px 14px 18px;
+    border-left: 3px solid #00ff41;
+    box-shadow: 0 0 10px #00ff4155;
+    font-size: 15px;
+    font-family: 'Courier New', monospace;
+    overflow-x: auto;
+}
+
+.form-container ul li strong {
+    font-size: 114%;
+    color: #00ff41;
+    letter-spacing: .5px;
+}
+
+.form-container ul li small {
+    display: inline-block;
+    color: #6fff95;
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+/* Edit and delete links */
+.form-container ul li a {
+    color: #00ff41;
+    text-decoration: underline;
+    font-size: 15px;
+    margin-left: 8px;
+    transition: color .2s;
+}
+
+.form-container ul li a:hover {
+    color: #101a13;
+    background: #00ff41;
+    text-shadow: none;
+    border-radius: 0;
+    padding: 2px 8px;
+}
+
+.form-container ul li form {
+    display: inline-block;
+    margin: 0 4px 0 0;
+}
+
+/* hr line styling */
+.form-container hr {
+    border: none;
+    border-top: 2px solid #00ff41;
+    margin: 32px 0 24px 0;
+    box-shadow: 0 0 8px #00ff4177;
+}
+  
+/* Responsive tweaks */
+@media (max-width:700px) {
+    .form-container {
+        padding: 16px 8vw;
+        max-width: 97vw;
+    }
+}
+@media (max-width:540px) {
+    .form-container {
+        padding: 7vw 2vw 5vw 2vw;
+        max-width: 99vw;
+        font-size: 95%;
+    }
+    .form-container label,
+    .form-container button,
+    .form-container .cancel-btn,
+    .form-container input[type="text"] {
+        font-size: 91%;
+    }
+    .form-container ul li {
+        font-size: 93%;
+        padding: 7vw 2vw 3vw 2vw;
+    }
+}

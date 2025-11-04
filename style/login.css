@@ -1,0 +1,220 @@
+/* Body Styling - Hacker Terminal Theme */
+body {
+    font-family: 'Courier New', 'Monaco', 'Consolas', monospace;
+    background-color: #000;
+    color: #00ff41;
+    min-height: 100vh;
+    text-shadow: 0 0 5px #00ff41;
+    margin: 0;
+    padding: 0;
+}
+
+/* Form Container - Terminal Style */
+.form-container {
+    background-color: #0a0a0a;
+    padding: 30px;
+    border: 2px solid #00ff41;
+    border-radius: 0;
+    box-shadow: 0 0 20px rgba(0, 255, 65, 0.3), inset 0 0 20px rgba(0, 255, 65, 0.1);
+    width: 100%;
+    max-width: 400px;
+    margin: 80px auto 20px auto;
+    color: #00ff41;
+}
+
+/* Form Heading */
+h1 {
+    text-align: center;
+    color: #00ff41;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #00ff41;
+    font-weight: normal;
+}
+
+/* Label Styling */
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #00ff41;
+    font-weight: normal;
+    font-family: 'Courier New', monospace;
+}
+
+/* Input Styling - Terminal Style */
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #00ff41;
+    border-radius: 0;
+    font-size: 16px;
+    background-color: #000;
+    color: #00ff41;
+    font-family: 'Courier New', monospace;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 5px rgba(0, 255, 65, 0.3);
+}
+
+/* Focus Effect on Input */
+input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus {
+    border-color: #00ff41;
+    background-color: #0a0a0a;
+    outline: none;
+    box-shadow: 0 0 15px rgba(0, 255, 65, 0.5);
+}
+
+/* Submit Button Styling - Terminal Style */
+button {
+    background-color: #000;
+    color: #00ff41;
+    border: 2px solid #00ff41;
+    padding: 12px 20px;
+    font-size: 16px;
+    width: 100%;
+    border-radius: 0;
+    cursor: pointer;
+    font-family: 'Courier New', monospace;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 255, 65, 0.3);
+}
+
+/* Hover Effect for Button */
+button:hover {
+    background-color: #00ff41;
+    color: #000;
+    box-shadow: 0 0 20px rgba(0, 255, 65, 0.8);
+    text-shadow: none;
+}
+
+/* Links */
+a {
+    color: #00ff41;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-family: 'Courier New', monospace;
+}
+
+a:hover {
+    color: #00ff41;
+    text-shadow: 0 0 10px #00ff41;
+}
+
+.forget_pass {
+    display: block;
+    text-align: right;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* Toast Messages */
+.toast {
+    padding: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+    border-radius: 0;
+    border: 1px solid #00ff41;
+    color: #00ff41;
+    font-family: 'Courier New', monospace;
+    text-shadow: 0 0 5px #00ff41;
+    background-color: #0a0a0a;
+    box-shadow: 0 0 10px rgba(0, 255, 65, 0.3);
+}
+
+.bg-success {
+    background-color: #0a0a0a;
+    border-color: #00ff41;
+    color: #00ff41;
+}
+
+.bg-danger {
+    background-color: #0a0a0a;
+    border-color: #ff0000;
+    color: #ff0000;
+    text-shadow: 0 0 5px #ff0000;
+}
+
+.bg-warning {
+    background-color: #0a0a0a;
+    border-color: #ffff00;
+    color: #ffff00;
+    text-shadow: 0 0 5px #ffff00;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    body {
+        padding: 0;
+    }
+
+    .form-container {
+        max-width: 90%;
+        margin: 60px auto 20px auto;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    input[type="text"], input[type="email"], input[type="password"] {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .toast {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .forget_pass {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-container {
+        max-width: 95%;
+        padding: 15px;
+        margin: 40px auto 15px auto;
+    }
+
+    h1 {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    label {
+        font-size: 13px;
+    }
+
+    input[type="text"], input[type="email"], input[type="password"] {
+        font-size: 14px;
+        padding: 8px;
+        margin-bottom: 15px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .forget_pass {
+        font-size: 12px;
+    }
+
+    .toast {
+        font-size: 12px;
+        padding: 8px;
+        margin-bottom: 10px;
+    }
+}
